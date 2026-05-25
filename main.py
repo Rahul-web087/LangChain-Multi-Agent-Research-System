@@ -1,7 +1,5 @@
-from src.tools.tools import web_search,scrape_url
+from src.pipelines.pipeline import run_research_pipeline
 
-results = web_search.invoke(
-    " what is latest news in Odisha"
-)
 
-print(results)
+topic = "The impact of Naveen Patnaik In Odisha"
+run_research_pipeline(topic)
